@@ -2,16 +2,18 @@
 
 Hi there :)
 
-I'm a passionate Blockchain Security Researcher and a Cybersecurity Engineer. My journey into Web3 security started with the Cyfrin Updraft program, where I completed all foundational and intermediate Solidity courses, culminating in the Advanced Smart Contract Security course.
+I'm a passionate and independent Blockchain Security Researcher and a Cybersecurity Engineer. My journey into Web3 security started with the Cyfrin Updraft program, where I completed all foundational and intermediate Solidity courses, culminating in the Advanced Smart Contract Security course.
 
 After completing my training, I jumped straight into Web3 security competitions through platforms such as [CodeHawks](https://codehawks.cyfrin.io/contests?contestType=all&ended=true&judging=true&live=true&sort=state&upcoming=true), [Cantina](https://cantina.xyz/opportunities/competitions) and [Sherlock](https://audits.sherlock.xyz/contests). These contests have been an incredible learning experience. I’ve discovered a true passion for finding vulnerabilities, strengthening blockchain ecosystems, and continuously learning new concepts across the Web3 space.
 
 I’m also proud to be part of KaplanLabs, a team I co-founded with my two brothers [Santipu](https://github.com/santipu03/santipu03/tree/main) and [tonips](https://cantina.xyz/u/tonips). We've been steadily improving and are close to earning LSW status on Sherlock. You can check our profile [here](https://audits.sherlock.xyz/watson/KaplanLabs)
 
 ### Additional Info
-- No bug bounty submissions yet — will come soon ;).
+- No bug bounty submissions yet — Will come soon ;)
 
 - [Cantina Public Profile](https://cantina.xyz/u/maptool)
+  
+- Bachelor's degree in Cybersecurity Engineering.
 
 ### Other
 - Passionate for playing football (Currently injured 🙃).
@@ -55,5 +57,9 @@ You can contact me through [@__maptool](https://x.com/__maptool)
 | [Alto Lending](https://www.altofoundation.org/) |  October 2025  | Lending | [Bailsec](https://bailsec.io/)    |  _pending_             |
 | [Lista DAO Liquidator](https://lista.org/) |  October 2025  | Lending (Morpho fork) | [Bailsec](https://bailsec.io/)     |  _pending_             |
 | [Lista DAO DEX](https://lista.org/) |  September 2025  | Curve StableSwap Fork | [Bailsec](https://bailsec.io/)      | Team |  _pending_             |
-| [Paymonade](https://paymonade.tech/)|  September 2025  | Curve Wrapper | [Bailsec](https://bailsec.io/)      | Team |  _pending_             |
-| [Paymonade](https://paymonade.tech/) |  July 2025  | Stablecoin Router | [Bailsec](https://bailsec.io/)      | Team |  _pending_   
+| [Paymonade](https://paymonade.tech/)|  September 2025  | Curve Wrapper | [Bailsec](https://bailsec.io/)      | Team |  _pending_  |
+| [Paymonade](https://paymonade.tech/) |  July 2025  | Stablecoin Router | [Bailsec](https://bailsec.io/)      | Team |  _pending_  
+
+## Bug bounty
+
+Currently doing a private bug bounty :)
