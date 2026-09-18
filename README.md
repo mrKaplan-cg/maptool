@@ -62,4 +62,4 @@ You can contact me through [@__maptool](https://x.com/__maptool)
 
 ## Bug bounty
 
-Currently doing a private bug bounty :)
+Currently doing a private bug bounty with BurraSec :)
