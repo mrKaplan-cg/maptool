@@ -2,14 +2,12 @@
 
 Hi there :)
 
-I'm a passionate and independent Blockchain Security Researcher and a Cybersecurity Engineer. My journey into Web3 security started with the Cyfrin Updraft program, where I completed all foundational and intermediate Solidity courses, culminating in the Advanced Smart Contract Security course.
+I'm a passionate and independent Blockchain Security Researcher and a Cybersecurity Engineer. I was introduced to Web3 security through the Cyfrin Upgraft program. After completing some courses I jumped straight into Web3 security competitions through platforms such as [CodeHawks](https://codehawks.cyfrin.io/contests?contestType=all&ended=true&judging=true&live=true&sort=state&upcoming=true), [Cantina](https://cantina.xyz/opportunities/competitions) and [Sherlock](https://audits.sherlock.xyz/contests). It has been an interesting experience and I learned a lot through it in all aspects.
 
-After completing my training, I jumped straight into Web3 security competitions through platforms such as [CodeHawks](https://codehawks.cyfrin.io/contests?contestType=all&ended=true&judging=true&live=true&sort=state&upcoming=true), [Cantina](https://cantina.xyz/opportunities/competitions) and [Sherlock](https://audits.sherlock.xyz/contests). These contests have been an incredible learning experience. I’ve discovered a true passion for finding vulnerabilities, strengthening blockchain ecosystems, and continuously learning new concepts across the Web3 space.
-
-I’m also proud to be part of KaplanLabs, a team I co-founded with my two brothers [Santipu](https://github.com/santipu03/santipu03/tree/main) and [tonips](https://cantina.xyz/u/tonips). We've been steadily improving and are close to earning LSW status on Sherlock. You can check our profile [here](https://audits.sherlock.xyz/watson/KaplanLabs)
+I’m also proud to be part of KaplanLabs, a team I co-founded with my two brothers [Santipu](https://github.com/santipu03/santipu03/tree/main) and [tonips](https://cantina.xyz/u/tonips). We've been steadily improving and are close to earning LSW status on Sherlock.
 
 ### Additional Info
-- No bug bounty submissions yet — Will come soon ;)
+- No public bug bounty submissions yet — Will come soon ;)
 
 - [Cantina Public Profile](https://cantina.xyz/u/maptool)
   
@@ -40,6 +38,8 @@ You can contact me through [@__maptool](https://x.com/__maptool)
 ## Private Audits
 |    Audit     |    Date    | Category  | Provider      |  Report  |
 |----------|--------------|------|---------|-----|
+| Eqx |  September 2026  | Hyperliquid Funding Rate Carry Vault | [Bailsec](https://bailsec.io/)      |  _pending_             |
+| [Centrifuge](https://centrifuge.io/) |  September 2026  | Private Bug Bounty | [BurraSec](https://www.burrasec.com/)      | null            |
 | [Lista Surfin](https://lista.org/) |  June 2026  | Off-chain lending adapter | [Bailsec](https://bailsec.io/)      |  _pending_             |
 | [AmbitLabs](https://ambit.finance/) |  June 2026  | RWA Markets | [Bailsec](https://bailsec.io/)     |  _pending_             |
 | [Lista Yield Buffer](https://lista.org/) |  June 2026  | Allocation Vault Buffer | [Bailsec](https://bailsec.io/)     | [Report](https://github.com/bailsec/BailSec/blob/main/Bailsec%20-%20Lista%20Dao%20%E2%80%93%20Yield%20Buffer%20%E2%80%93%20Final%20Audit%20Report.pdf)             |
@@ -60,6 +60,3 @@ You can contact me through [@__maptool](https://x.com/__maptool)
 | [Paymonade](https://paymonade.tech/)|  September 2025  | Curve Wrapper | [Bailsec](https://bailsec.io/)      | Team |  _pending_  |
 | [Paymonade](https://paymonade.tech/) |  July 2025  | Stablecoin Router | [Bailsec](https://bailsec.io/)      | Team |  _pending_  
 
-## Bug bounty
-
-Currently doing a private bug bounty with BurraSec :)
