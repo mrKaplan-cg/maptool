@@ -16,7 +16,7 @@ I’m also proud to be part of KaplanLabs, a team I co-founded with my two broth
 - Bachelor's degree in Cybersecurity Engineering.
 
 ### Other
-- Passionate for playing football (Currently injured 🙃).
+- Passionate for playing football.
 
 You can contact me through [@__maptool](https://x.com/__maptool)
 
