@@ -2,7 +2,7 @@
 
 Hi there :)
 
-I'm a passionate and independent Blockchain Security Researcher and a Cybersecurity Engineer. I was introduced to Web3 security through the Cyfrin Upgraft program. After completing some courses I jumped straight into Web3 security competitions through platforms such as [CodeHawks](https://codehawks.cyfrin.io/contests?contestType=all&ended=true&judging=true&live=true&sort=state&upcoming=true), [Cantina](https://cantina.xyz/opportunities/competitions) and [Sherlock](https://audits.sherlock.xyz/contests). It has been an interesting experience and I learned a lot through it in all aspects.
+I'm a passionate and independent Blockchain Security Researcher and a Cybersecurity Engineer. I was introduced to Web3 security through the Cyfrin Upgraft program. After completing some courses I jumped straight into Web3 security competitions through platforms such as [CodeHawks](https://codehawks.cyfrin.io/contests?contestType=all&ended=true&judging=true&live=true&sort=state&upcoming=true), [Cantina](https://cantina.xyz/opportunities/competitions) and [Sherlock](https://audits.sherlock.xyz/contests). It has been an interesting experience, and I learned a lot through it in all aspects. Over the past few years, I’ve been working as a freelance security researcher, conducting private audits for several Web3 security firms, including BailSec and Burrasec. I also currently hold a freelance contract with Certora.
 
 I’m also proud to be part of KaplanLabs, a team I co-founded with my two brothers [Santipu](https://github.com/santipu03/santipu03/tree/main) and [tonips](https://cantina.xyz/u/tonips). We've been steadily improving and are close to earning LSW status on Sherlock.
 
@@ -10,6 +10,8 @@ I’m also proud to be part of KaplanLabs, a team I co-founded with my two broth
 - No public bug bounty submissions yet — Will come soon ;)
 
 - [Cantina Public Profile](https://cantina.xyz/u/maptool)
+
+- Higher Vocational Diploma in Cybersecurity
   
 - Bachelor's degree in Cybersecurity Engineering.
 
