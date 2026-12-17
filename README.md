@@ -7,7 +7,6 @@ I'm a passionate and independent Blockchain Security Researcher and a Cybersecur
 I’m also proud to be part of KaplanLabs, a team I co-founded with my two brothers [Santipu](https://github.com/santipu03/santipu03/tree/main) and [tonips](https://cantina.xyz/u/tonips). We've been steadily improving and are close to earning LSW status on Sherlock.
 
 ### Additional Info
-- No public bug bounty submissions yet — Will come soon ;)
 
 - [Cantina Public Profile](https://cantina.xyz/u/maptool)
 
