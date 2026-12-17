@@ -40,7 +40,12 @@ You can contact me through [@__maptool](https://x.com/__maptool)
 ## Private Audits
 |    Audit     |    Date    | Category  | Provider      |  Report  |
 |----------|--------------|------|---------|-----|
-| Eqx |  September 2026  | Hyperliquid Funding Rate Carry Vault | [Bailsec](https://bailsec.io/)      |  _pending_             |
+| [40 Acres - ACE](https://www.ace.credit/) |  November 2026  | Fixed-Term Lending Market | [Bailsec](https://bailsec.io/)      |  _pending_   |
+| Aperta - Phase 2 |  November 2026  | Principal and Yield Tokenization | [Bailsec](https://bailsec.io/)      |  _pending_             |
+| Symbiotic - Reinsurance |  October 2026  | NAV-Priced Tokenized Reinsurance Vault | [Bailsec](https://bailsec.io/)      |  _pending_      |
+| Aperta - Phase 1 |  October 2026  | ERC-4626 / ERC-7540 Epoch-Based Vault | [Bailsec](https://bailsec.io/)      |  _pending_             |
+| Greek.fi - Options Protocol |  October 2026  | Fully Collateralized Options Protocol | [Bailsec](https://bailsec.io/)      |  _pending_     |
+| Eqx |  October 2026  | Hyperliquid Funding Rate Carry Vault | [Bailsec](https://bailsec.io/)      |  _pending_             |
 | [Centrifuge](https://centrifuge.io/) |  September 2026  | Private Bug Bounty | [BurraSec](https://www.burrasec.com/)      | null            |
 | [Lista Surfin](https://lista.org/) |  June 2026  | Off-chain lending adapter | [Bailsec](https://bailsec.io/)      |  _pending_             |
 | [AmbitLabs](https://ambit.finance/) |  June 2026  | RWA Markets | [Bailsec](https://bailsec.io/)     |  _pending_             |
