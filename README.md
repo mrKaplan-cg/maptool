@@ -2,7 +2,7 @@
 
 Hi there :)
 
-I'm a passionate and independent Blockchain Security Researcher and a Cybersecurity Engineer. I was introduced to Web3 security through the Cyfrin Upgraft program. After completing some courses I jumped straight into Web3 security competitions through platforms such as [CodeHawks](https://codehawks.cyfrin.io/contests?contestType=all&ended=true&judging=true&live=true&sort=state&upcoming=true), [Cantina](https://cantina.xyz/opportunities/competitions) and [Sherlock](https://audits.sherlock.xyz/contests). It has been an interesting experience, and I learned a lot through it in all aspects. Over the past few years, I’ve been working as a freelance security researcher, conducting private audits for several Web3 security firms, including BailSec and Burrasec. I also currently hold a freelance contract with Certora.
+I'm a passionate and independent Blockchain Security Researcher and a Cybersecurity Engineer. I was introduced to Web3 security through the Cyfrin Upgraft program. After completing some courses, I jumped straight into Web3 security competitions through platforms such as [CodeHawks](https://codehawks.cyfrin.io/contests?contestType=all&ended=true&judging=true&live=true&sort=state&upcoming=true), [Cantina](https://cantina.xyz/opportunities/competitions) and [Sherlock](https://audits.sherlock.xyz/contests). It has been an interesting experience, and I learned a lot through it in all aspects. Over the past few years, I’ve been working as a freelance security researcher, conducting private audits for several Web3 security firms, including BailSec and Burrasec. I also currently hold a freelance contract with Certora.
 
 I’m also proud to be part of KaplanLabs, a team I co-founded with my two brothers [Santipu](https://github.com/santipu03/santipu03/tree/main) and [tonips](https://cantina.xyz/u/tonips). We've been steadily improving and are close to earning LSW status on Sherlock.
 
@@ -42,28 +42,28 @@ You can contact me through [@__maptool](https://x.com/__maptool)
 |----------|--------------|------|---------|-----|
 | [40 Acres - ACE](https://www.ace.credit/) |  November 2026  | Fixed-Term Lending Market | [Bailsec](https://bailsec.io/)      |  _pending_   |
 | Aperta - Phase 2 |  November 2026  | Principal and Yield Tokenization | [Bailsec](https://bailsec.io/)      |  _pending_             |
-| Symbiotic - Reinsurance |  October 2026  | NAV-Priced Tokenized Reinsurance Vault | [Bailsec](https://bailsec.io/)      |  _pending_      |
+| [Symbiotic - Reinsurance](https://symbiotic.fi/) |  October 2026  | NAV-Priced Tokenized Reinsurance Vault | [Bailsec](https://bailsec.io/)      |  _pending_      |
 | Aperta - Phase 1 |  October 2026  | ERC-4626 / ERC-7540 Epoch-Based Vault | [Bailsec](https://bailsec.io/)      |  _pending_             |
-| Greek.fi - Options Protocol |  October 2026  | Fully Collateralized Options Protocol | [Bailsec](https://bailsec.io/)      |  _pending_     |
-| Eqx |  October 2026  | Hyperliquid Funding Rate Carry Vault | [Bailsec](https://bailsec.io/)      |  _pending_             |
+| [Greek.fi - Options Protocol](https://greek.fi/) |  October 2026  | Fully Collateralized Options Protocol | [Bailsec](https://bailsec.io/)      |  _pending_     |
+| [Eqx](https://eqxlabs.io/) |  October 2026  | Hyperliquid Funding Rate Carry Vault | [Bailsec](https://bailsec.io/)      |  _pending_             |
 | [Centrifuge](https://centrifuge.io/) |  September 2026  | Private Bug Bounty | [BurraSec](https://www.burrasec.com/)      | null            |
-| [Lista Surfin](https://lista.org/) |  June 2026  | Off-chain lending adapter | [Bailsec](https://bailsec.io/)      |  _pending_             |
-| [AmbitLabs](https://ambit.finance/) |  June 2026  | RWA Markets | [Bailsec](https://bailsec.io/)     |  _pending_             |
-| [Lista Yield Buffer](https://lista.org/) |  June 2026  | Allocation Vault Buffer | [Bailsec](https://bailsec.io/)     | [Report](https://github.com/bailsec/BailSec/blob/main/Bailsec%20-%20Lista%20Dao%20%E2%80%93%20Yield%20Buffer%20%E2%80%93%20Final%20Audit%20Report.pdf)             |
-| [Lista Collateral Yield Vault](https://lista.org/) |  June 2026  | Collateral Vault | [Bailsec](https://bailsec.io/)    |  _pending_             |
-| [Octant Voting](https://octant.app/dashboard/projects) |  May 2026  | Voting | [Bailsec](https://bailsec.io/)       |  _pending_             |
-| [StaderLabs - BnbX/MaticX](https://octant.app/dashboard/projects) |  May 2026  | Sunset migration | [Bailsec](https://bailsec.io/)      | Team |  _pending_             |
-| [ETH STRAT](https://www.ethstrat.xyz/) |  January 2026  | Treasury | [Bailsec](https://bailsec.io/)      |  _pending_             |
-| [Lista Credit Broker Liquidation](https://lista.org/) |  January 2026  | Lending Broker | [Bailsec](https://bailsec.io/)     |  _pending_             |
-| [Lista Credit Broker](https://lista.org/) |  January 2026  | Lending Broker | [Bailsec](https://bailsec.io/)     |  [Report](https://github.com/bailsec/BailSec/blob/main/Bailsec%20-%20Lista%20Dao%20-%20Credit%20Loan%20-%20Final%20Report.pdf)             |
-| [Five Pillars Token](https://www.fivepillarstoken.com/) |  December 2025  | Vesting | [Bailsec](https://bailsec.io/)     |  _pending_             |
-| [Symbiotic Rewards V2](https://symbiotic.fi/) |  December 2025  | Rewards | [Bailsec](https://bailsec.io/)     |  _pending_             |
-| [Lista SlisBNBProvider](https://lista.org/) |  November 2025  | Lending | [Bailsec](https://bailsec.io/)      |  _pending_             |
-| [Lista Lending Broker](https://lista.org/)  |  November 2025  | Lending Broker | [Bailsec](https://bailsec.io/)      |  _pending_             |
-| [Alto Staking](https://www.altofoundation.org/) |  October 2025  | Staking | [Bailsec](https://bailsec.io/)     |  _pending_             |
-| [Alto Lending](https://www.altofoundation.org/) |  October 2025  | Lending | [Bailsec](https://bailsec.io/)    |  _pending_             |
-| [Lista DAO Liquidator](https://lista.org/) |  October 2025  | Lending (Morpho fork) | [Bailsec](https://bailsec.io/)     |  _pending_             |
-| [Lista DAO DEX](https://lista.org/) |  September 2025  | Curve StableSwap Fork | [Bailsec](https://bailsec.io/)      | Team |  _pending_             |
-| [Paymonade](https://paymonade.tech/)|  September 2025  | Curve Wrapper | [Bailsec](https://bailsec.io/)      | Team |  _pending_  |
-| [Paymonade](https://paymonade.tech/) |  July 2025  | Stablecoin Router | [Bailsec](https://bailsec.io/)      | Team |  _pending_  
+| [Lista Surfin](https://lista.org/) |  June 2026  | Earn Pools Funding Off-Chain Credit | [Bailsec](https://bailsec.io/)      |  _pending_             |
+| [AmbitLabs](https://ambit.finance/) |  June 2026  | Lending Market for ERC-7540 RWA Collateral | [Bailsec](https://bailsec.io/)     |  _pending_             |
+| [Lista Yield Buffer](https://lista.org/) |  June 2026  | Vault Yield Smoothing Buffer | [Bailsec](https://bailsec.io/)     | [Report](https://github.com/bailsec/BailSec/blob/main/Bailsec%20-%20Lista%20Dao%20%E2%80%93%20Yield%20Buffer%20%E2%80%93%20Final%20Audit%20Report.pdf)             |
+| [Lista Collateral Yield Vault](https://lista.org/) |  June 2026  | slisBNB Launchpool Yield Vault | [Bailsec](https://bailsec.io/)    |  _pending_             |
+| [Octant Voting](https://octant.app/dashboard/projects) |  May 2026  | ZK Quadratic Funding Vote Tally | [Bailsec](https://bailsec.io/)       |  _pending_             |
+| [StaderLabs - BnbX/MaticX](https://octant.app/dashboard/projects) |  May 2026  | Liquid Staking Token Sunset | [Bailsec](https://bailsec.io/)      | Team |  _pending_             |
+| [ETH STRAT](https://www.ethstrat.xyz/) |  January 2026  | ETH Treasury with Convertible Notes and Term Loans | [Bailsec](https://bailsec.io/)      |  _pending_             |
+| [Lista Credit Broker Liquidation](https://lista.org/) |  January 2026  | Credit Loan Liquidations| [Bailsec](https://bailsec.io/)     |  _pending_             |
+| [Lista Credit Broker](https://lista.org/) |  January 2026  | Fixed-Rate Credit-Backed Loans | [Bailsec](https://bailsec.io/)     |  [Report](https://github.com/bailsec/BailSec/blob/main/Bailsec%20-%20Lista%20Dao%20-%20Credit%20Loan%20-%20Final%20Report.pdf)             |
+| [Five Pillars Token](https://www.fivepillarstoken.com/) |  December 2025  | Token Deposit and Referral Reward Pools | [Bailsec](https://bailsec.io/)     |  _pending_             |
+| [Symbiotic Rewards V2](https://symbiotic.fi/) |  December 2025  | Restaking Rewards Distribution | [Bailsec](https://bailsec.io/)     |  _pending_             |
+| [Lista SlisBNBProvider](https://lista.org/) |  November 2025  | Liquid Staking Collateral Provider | [Bailsec](https://bailsec.io/)      |  _pending_             |
+| [Lista Lending Broker](https://lista.org/)  |  November 2025  | Fixed-Term and Fixed-Rate Lending Broker | [Bailsec](https://bailsec.io/)      |  _pending_             |
+| [Alto Staking](https://www.altofoundation.org/) |  October 2025  | Token Staking and Rewards Distribution | [Bailsec](https://bailsec.io/)     |  _pending_             |
+| [Alto Lending](https://www.altofoundation.org/) |  October 2025  | Isolated Lending and Stablecoin Mint Markets | [Bailsec](https://bailsec.io/)    |  _pending_             |
+| [Lista DAO Liquidator](https://lista.org/) |  October 2025  | StableSwap LP Collateral and Liquidators | [Bailsec](https://bailsec.io/)     |  _pending_             |
+| [Lista DAO DEX](https://lista.org/) |  September 2025  | Oracle-Guarded StableSwap AMM | [Bailsec](https://bailsec.io/)      | Team |  _pending_             |
+| [Paymonade](https://paymonade.tech/)|  September 2025  | Curve Pool Wrapper with Fee Layer | [Bailsec](https://bailsec.io/)      | Team |  _pending_  |
+| [Paymonade](https://paymonade.tech/) |  July 2025  | Oracle-Validated Local Stablecoin Swap Router | [Bailsec](https://bailsec.io/)      | Team |  _pending_  
 
